@@ -1,0 +1,47 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Testing / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local databases / generated memory
+memory/chroma_db/
+memory/.embedding_cache.json
+
+# Generated outputs
+reports/_uploaded.html
+reports/*.pdf
+planner/task_plan.csv
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
